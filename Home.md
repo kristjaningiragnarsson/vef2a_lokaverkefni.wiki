@@ -3,4 +3,4 @@
 
 1. byrjað á lokaverkefni
 2. set inn connection við database 
-3. lika var set inn index siðu
+3. set inn index siðu
