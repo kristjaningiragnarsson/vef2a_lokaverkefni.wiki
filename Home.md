@@ -6,3 +6,4 @@
 3. set inn index siðu
 4. database koði af tables set inn
 5. login var addað
+6. user siða var addað
